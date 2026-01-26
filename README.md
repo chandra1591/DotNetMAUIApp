@@ -8,9 +8,9 @@ It is designed to run on Android, iOS, Windows, and macOS from a single codebase
 
 ## Architecture
 The application follows MVVM, which ensures clean separation of concerns:
-- # Model – Represents data and business logic.
-- # View – The user interface (UI) components . UI (XAML pages).
-- # ViewModel – Acts as a bridge between the Model and View, handling data binding and commands.
+- **Model** – Represents data and business logic.
+- **View** – The user interface (UI) components . UI (XAML pages).
+- **ViewModel** – Acts as a bridge between the Model and View, handling data binding and commands.
 
 ## Benefits:
 - Improved testability
