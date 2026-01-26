@@ -28,10 +28,8 @@ The application follows MVVM, which ensures clean separation of concerns:
 - ✔️ Cross-platform support
 
 ## Screens
-<img width="1440" height="3120" alt="Screenshot_1769412871" src="https://github.com/user-attachments/assets/b616336c-0499-4b2c-9353-ad16fa30e7af" />
-<img width="1440" height="3120" alt="Screenshot_1769412881" src="https://github.com/user-attachments/assets/23e457a5-3df7-4a01-b2b8-9f0ebadb7a01" />
-<img width="1440" height="3120" alt="Screenshot_1769412904" src="https://github.com/user-attachments/assets/f1299d2f-b930-458c-b351-81686b377036" />
-<img width="1440" height="3120" alt="Screenshot_1769412894" src="https://github.com/user-attachments/assets/c4aa0384-c926-458c-9fd5-4e2bcae0de4a" />
-
+<img width="1200" height="2120" alt="Screenshot_1769412871" src="https://github.com/user-attachments/assets/b616336c-0499-4b2c-9353-ad16fa30e7af" />
+<img width="1200" height="2120" alt="Screenshot_1769412881" src="https://github.com/user-attachments/assets/23e457a5-3df7-4a01-b2b8-9f0ebadb7a01" />
+<img width="1200" height="2120" alt="Screenshot_1769412904" src="https://github.com/user-attachments/assets/f1299d2f-b930-458c-b351-81686b377036" />
 
 
