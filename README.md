@@ -28,8 +28,8 @@ The application follows MVVM, which ensures clean separation of concerns:
 - ✔️ Cross-platform support
 
 ## Screens
+<img width="320" height="568" alt="Screenshot_1769774667" src="https://github.com/user-attachments/assets/12d81a4e-bd7b-4c21-8486-2ecb375f9694" />
+<img width="320" height="568" alt="Screenshot_1769774704" src="https://github.com/user-attachments/assets/8b8fa625-de41-4c09-841b-e2e1517d615a" />
 <img width="320" height="568" alt="Screenshot_1769412871" src="https://github.com/user-attachments/assets/b616336c-0499-4b2c-9353-ad16fa30e7af" />
 <img width="320" height="568" alt="Screenshot_1769412881" src="https://github.com/user-attachments/assets/23e457a5-3df7-4a01-b2b8-9f0ebadb7a01" />
 <img width="320" height="568" alt="Screenshot_1769412904" src="https://github.com/user-attachments/assets/f1299d2f-b930-458c-b351-81686b377036" />
-
-
