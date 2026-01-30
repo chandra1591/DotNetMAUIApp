@@ -2,7 +2,6 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MyMAUIApp.Models;
 using MyMAUIApp.Services;
-using System.Threading.Tasks;
 using System.Web;
 
 
@@ -20,12 +19,12 @@ public partial class CarDetailsViewModel : BaseViewModel, IQueryAttributable
     }
 
     [ObservableProperty]
-	Car car;
+    Car car;
 
     [ObservableProperty]
     int id;
 
-    
+
     void IQueryAttributable.ApplyQueryAttributes(IDictionary<string, object> query)
     {
         Id = Convert.ToInt32(HttpUtility.UrlDecode(query["Id"].ToString()));

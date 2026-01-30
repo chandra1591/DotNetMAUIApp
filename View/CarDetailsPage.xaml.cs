@@ -4,11 +4,11 @@ namespace MyMAUIApp.View;
 
 public partial class CarDetailsPage : ContentPage
 {
-	private readonly CarDetailsViewModel carDetailsViewModel;
+    private readonly CarDetailsViewModel carDetailsViewModel;
 
     public CarDetailsPage(CarDetailsViewModel carDetailsViewModel)
-	{
-		InitializeComponent();
+    {
+        InitializeComponent();
         BindingContext = carDetailsViewModel;
         this.carDetailsViewModel = carDetailsViewModel;
     }

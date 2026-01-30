@@ -1,7 +1,4 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace MyMAUIApp.ViewModel
 {
@@ -14,7 +11,7 @@ namespace MyMAUIApp.ViewModel
         [NotifyPropertyChangedFor(nameof(IsNotLoading))]
         bool isLoading;
 
-       
+
         public bool IsNotLoading => !isLoading;
     }
 }

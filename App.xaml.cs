@@ -1,10 +1,11 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+﻿using MyMAUIApp.Models;
 using MyMAUIApp.Services;
 
 namespace MyMAUIApp
 {
     public partial class App : Application
     {
+        public static UserInfo CurrentUser { get; set; }
         public static CarService CarService { get; private set; }
         public App(CarService carService)
         {

@@ -14,13 +14,11 @@ namespace MyMAUIApp
             Batteries_V2.Init();
 
             var builder = MauiApp.CreateBuilder();
-            builder
-                .UseMauiApp<App>()
-                .ConfigureFonts(fonts =>
-                {
-                    fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
-                    fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
-                });
+            builder.UseMauiApp<App>().ConfigureFonts(fonts =>
+            {
+                fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
+                fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+            });
 
             // ✅ Database Path
             var dbPath = Path.Combine(FileSystem.AppDataDirectory, "car.db3");
@@ -35,8 +33,12 @@ namespace MyMAUIApp
             // ViewModels
             builder.Services.AddSingleton<CarListViewModel>();
             builder.Services.AddSingleton<CarDetailsViewModel>();
+            builder.Services.AddSingleton<LoadingViewModel>();
+            builder.Services.AddSingleton<LoginViewModel>();
 
             // Pages
+            builder.Services.AddSingleton<LoadingPage>();
+            builder.Services.AddSingleton<LoginPage>();
             builder.Services.AddSingleton<MainPage>();
             builder.Services.AddSingleton<CarDetailsPage>();
 

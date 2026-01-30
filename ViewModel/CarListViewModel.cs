@@ -8,7 +8,7 @@ using System.Diagnostics;
 
 namespace MyMAUIApp.ViewModel
 {
-    public partial class CarListViewModel: BaseViewModel
+    public partial class CarListViewModel : BaseViewModel
     {
         //private readonly CarService carService;
         private readonly APIService apiService;
@@ -16,7 +16,7 @@ namespace MyMAUIApp.ViewModel
         const string createButtonText = "Add Car";
         NetworkAccess accessType = Connectivity.Current.NetworkAccess;
         string message = string.Empty;
-        public ObservableCollection<Car> Cars { get; private set; } = new ();
+        public ObservableCollection<Car> Cars { get; private set; } = new();
 
         /* public CarListViewModel(CarService carService)
          {
@@ -55,14 +55,15 @@ namespace MyMAUIApp.ViewModel
         [RelayCommand]
         async Task SaveCar()
         {
-            if (string.IsNullOrEmpty(Make) || string.IsNullOrEmpty(Model) || string.IsNullOrEmpty(Vin)) {
-                await ShowAlert("Invali Data","Please insert valid data.");
+            if (string.IsNullOrEmpty(Make) || string.IsNullOrEmpty(Model) || string.IsNullOrEmpty(Vin))
+            {
+                await ShowAlert("Invali Data", "Please insert valid data.");
                 return;
             }
 
             var car = new Car
             {
-                
+
                 Make = Make,
                 Model = Model,
                 Vin = Vin
@@ -73,7 +74,7 @@ namespace MyMAUIApp.ViewModel
                 car.Id = CarId;
                 Console.WriteLine("Insert Cat  id " + CarId);
                 Debug.WriteLine("Insert Cat  id " + car.Id);
-               
+
                 if (accessType == NetworkAccess.Internet)
                 {
                     await apiService.UpdateCar(CarId, car);
@@ -110,7 +111,7 @@ namespace MyMAUIApp.ViewModel
         [RelayCommand]
         async Task DeleteCar(int Id)
         {
-            if(Id == 0)
+            if (Id == 0)
             {
                 await ShowAlert("Invalid Record", "Please try again");
                 return;
@@ -139,7 +140,8 @@ namespace MyMAUIApp.ViewModel
         }
 
         [RelayCommand]
-        async Task UpdateMyCar() {
+        async Task UpdateMyCar()
+        {
 
             if (string.IsNullOrEmpty(Make) || string.IsNullOrEmpty(Model) || string.IsNullOrEmpty(Vin))
             {
@@ -177,7 +179,7 @@ namespace MyMAUIApp.ViewModel
             try
             {
                 IsLoading = true;
-                if(Cars.Any()) Cars.Clear();
+                if (Cars.Any()) Cars.Clear();
                 var cars = new List<Car>();
                 if (accessType == NetworkAccess.Internet)
                 {
@@ -188,20 +190,21 @@ namespace MyMAUIApp.ViewModel
                     cars = App.CarService.GetCars();
                 }
                 //var cars = carService.GetCars();
-                 foreach (var car in cars) Cars.Add(car);
+                foreach (var car in cars) Cars.Add(car);
             }
-            catch (Exception ex) {
+            catch (Exception ex)
+            {
                 Debug.WriteLine($"Unable to get cars : {ex.Message}");
                 await ShowAlert("Error", "Failed to retive list of cars.");
             }
-            finally 
-            { 
+            finally
+            {
                 IsLoading = false;
                 IsRefreshing = false;
             }
         }
 
-        
+
         [RelayCommand]
         async Task GetCarDetails(int Id)
         {
@@ -250,9 +253,9 @@ namespace MyMAUIApp.ViewModel
             //    Model = car.Model;
             //    Vin = car.Vin;
             //}
-          
+
             Console.WriteLine($"Car Id {CarId}");
-           
+
         }
 
         [RelayCommand]
@@ -271,5 +274,5 @@ namespace MyMAUIApp.ViewModel
         }
 
     }
-    
+
 }

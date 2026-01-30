@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace MyMAUIApp.Resources
+﻿namespace MyMAUIApp.Resources
 {
     internal class SharedResource
     {

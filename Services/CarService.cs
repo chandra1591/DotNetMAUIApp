@@ -3,7 +3,7 @@ using SQLite;
 
 namespace MyMAUIApp.Services
 {
-    
+
 
     public class CarService
     {
@@ -42,7 +42,7 @@ namespace MyMAUIApp.Services
 
                 StatusMessage = "SQLite initialization failed: " + ex;
                 System.Diagnostics.Debug.WriteLine(StatusMessage);
-                throw; 
+                throw;
 
             }
         }
@@ -52,7 +52,7 @@ namespace MyMAUIApp.Services
             try
             {
                 Init();
-                if(car == null)
+                if (car == null)
                 {
                     throw new Exception("Invalid car record");
                 }
@@ -67,7 +67,8 @@ namespace MyMAUIApp.Services
             }
         }
 
-        public int DeleteCar(int Id) {
+        public int DeleteCar(int Id)
+        {
 
             try
             {
@@ -89,7 +90,7 @@ namespace MyMAUIApp.Services
                 Init();
                 return conn.Table<Car>().ToList();
             }
-            catch(Exception)
+            catch (Exception)
             {
                 StatusMessage = "Failed to retrieve data";
             }
@@ -106,11 +107,12 @@ namespace MyMAUIApp.Services
         public Car GetCar(int Id)
         {
             Init();
-           
+
             return conn.Table<Car>().FirstOrDefault(c => c.Id == Id);
         }
 
-        public void UpdateCar(Car car) {
+        public void UpdateCar(Car car)
+        {
             try
             {
                 Init();
